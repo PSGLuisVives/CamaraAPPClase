@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Permite acceso a archivos externos -->
+    <external-path name="external_files" path="." />
+    <!-- Permite acceso a archivos en caché -->
+    <cache-path name="cache" path="." />
+</paths>
